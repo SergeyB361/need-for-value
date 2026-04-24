@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git -C \"C:/Users/serge/need-for-value\" log --oneline -5)"
+    ]
+  }
+}
